@@ -1,0 +1,6 @@
+# Tạo tự động từ môi trường hiện tại
+pip freeze > requirements.txt
+numpy==1.24.0
+matplotlib==3.7.0
+scikit-learn==1.2.0
+pickle
