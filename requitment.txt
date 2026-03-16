@@ -1,0 +1,8 @@
+numpy
+torch
+tensorflow
+matplotlib
+ipykernel
+keras
+scikit-learn
+seaborn
